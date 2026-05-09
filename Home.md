@@ -10,10 +10,8 @@ yunohost/
 └── apps/
     └── cryptpad/
         ├── screenshots/
-        ├── yh-cryptpad-sandbox-nginx-fix.md
-        ├── yh-cryptpad-sandbox-nginx-fix_de.md
-        ├── yh-cryptpad-backup-setup.md
-        └── yh-cryptpad-backup-setup_de.md
+        ├── yh-cryptpad-sandbox-nginx.md
+        └── yh-cryptpad-sandbox-nginx_de.md
 ```
 
 ---
