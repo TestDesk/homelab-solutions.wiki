@@ -11,7 +11,7 @@ You can either browse the [repository directories](https://github.com/testdesk/h
 ### Apps
 |Name|Description|Link|
 |---|-|-|
-|Cryptpad|Sandbox Domain Fix - Certificate renewal fails, documents stuck on "Loading", backups fail|[EN](yunohost/apps/cryptpad/yh-cryptpad-sandbox-nginx.md) • [DE](yunohost/apps/cryptpad/yh-cryptpad-sandbox-nginx_de.md)|
+|Cryptpad|Sandbox Domain Fix - Certificate renewal fails, documents stuck on "Loading", backups fail|[EN](https://github.com/TestDesk/homelab-solutions/blob/main/yunohost/apps/cryptpad/yh-cryptpad-sandbox-nginx.md) • [DE](https://github.com/TestDesk/homelab-solutions/blob/main/yunohost/apps/cryptpad/yh-cryptpad-sandbox-nginx_de.md)|
 
 ### System
 
