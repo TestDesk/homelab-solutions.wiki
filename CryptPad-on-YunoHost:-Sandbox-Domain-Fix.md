@@ -1,4 +1,4 @@
-# CryptPad on YunoHost: Sandbox Domain Fix
+## Versions & Symptoms
 
 **Version:** May 2026  
 **YunoHost:** 12.1.39 (stable)  
