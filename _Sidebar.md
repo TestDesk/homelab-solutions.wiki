@@ -2,4 +2,4 @@
 
 - [Home](Home)
 - [YunoHost Apps](YunoHost)
-  - [CryptPad Sandbox nginx Fix](CryptPad-on-YunoHost-‐-Sandbox-Domain-Fix)
+  - [CryptPad - Sandbox nginx Fix](CryptPad-on-YunoHost-‐-Sandbox-Domain-Fix)
