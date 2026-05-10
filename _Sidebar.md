@@ -1,5 +1,4 @@
-## Homelab Solutions
+## Homelab Solutions Wiki
 
 - [Home](Home)
 - [YunoHost Apps](YunoHost)
-  - [CryptPad - Sandbox nginx Fix](CryptPad-on-YunoHost-‐-Sandbox-Domain-Fix)
